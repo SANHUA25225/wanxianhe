@@ -1,0 +1,10 @@
+辅助图A3 公共设施暴露统计图（建议，4.4节/附录）
+
+  - Bridge_Combine_SJ_formatted.csv  (1个文件)
+  - School_Combine_SJ_formatted.csv  (1个文件)
+  - Settlement_Combine_SJ_formatted.csv  (1个文件)
+  - 洪涝承灾体暴露性统计.xlsx  (1个文件)
+  - 泥石流承灾体暴露性统计.xlsx  (1个文件)
+
+制图要求：桥梁8座/学校8要素(7所)/居民点5处 按洪涝分级与
+组合归属统计柱状图；注记学校空间要素口径。

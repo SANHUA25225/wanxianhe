@@ -1,0 +1,731 @@
+{
+ "layerDefinitions": [
+  {
+   "type": "CIMRasterLayer",
+   "name": "Fig07_双灾种组合分布_配色",
+   "uRI": "CIMPATH=layers/fig07_hazard_combine_uvr.xml",
+   "visibility": true,
+   "expanded": true,
+   "layerType": "Operational",
+   "authoringApp": "ArcGISPro",
+   "spatialReference": {
+    "latestWkid": 32649,
+    "wkid": 32649
+   },
+   "dataConnection": {
+    "type": "CIMStandardDataConnection",
+    "workspaceConnectionString": "DATABASE=D:\\万乡河研究_最终验收版\\07_论文图件\\图件数据包\\Fig07_双灾种组合分布",
+    "workspaceFactory": "RasterWorkspace",
+    "dataset": "Hazard_Combine.tif",
+    "datasetType": "esriRasterLayer"
+   },
+   "renderer": {
+    "type": "CIMUniqueValueRenderer",
+    "fields": [
+     "Value"
+    ],
+    "useDefaultSymbol": false,
+    "defaultSymbol": {
+     "type": "CIMPolygonSymbol",
+     "symbolLayers": [
+      {
+       "type": "CIMSolidFill",
+       "enable": true,
+       "color": {
+        "type": "CIMRGBColor",
+        "r": 255,
+        "g": 255,
+        "b": 255,
+        "alpha": 0
+       }
+      }
+     ]
+    },
+    "defaultSymbolName": "",
+    "groups": [
+     {
+      "type": "CIMUniqueValueGroup",
+      "classes": [
+       {
+        "type": "CIMUniqueValueClass",
+        "editable": true,
+        "label": "洪涝中等×泥石流中等(组合1)",
+        "name": "洪涝中等×泥石流中等(组合1)",
+        "visible": true,
+        "symbol": {
+         "type": "CIMPolygonSymbol",
+         "symbolLayers": [
+          {
+           "type": "CIMSolidFill",
+           "enable": true,
+           "color": {
+            "type": "CIMRGBColor",
+            "r": 245,
+            "g": 212,
+            "b": 102,
+            "alpha": 100
+           }
+          }
+         ]
+        },
+        "values": [
+         {
+          "type": "CIMUniqueValue",
+          "fieldValues": [
+           "1"
+          ],
+          "isNull": false
+         }
+        ]
+       },
+       {
+        "type": "CIMUniqueValueClass",
+        "editable": true,
+        "label": "洪涝中等×泥石流较高(组合2)",
+        "name": "洪涝中等×泥石流较高(组合2)",
+        "visible": true,
+        "symbol": {
+         "type": "CIMPolygonSymbol",
+         "symbolLayers": [
+          {
+           "type": "CIMSolidFill",
+           "enable": true,
+           "color": {
+            "type": "CIMRGBColor",
+            "r": 236,
+            "g": 192,
+            "b": 58,
+            "alpha": 100
+           }
+          }
+         ]
+        },
+        "values": [
+         {
+          "type": "CIMUniqueValue",
+          "fieldValues": [
+           "2"
+          ],
+          "isNull": false
+         }
+        ]
+       },
+       {
+        "type": "CIMUniqueValueClass",
+        "editable": true,
+        "label": "洪涝中等×泥石流高(组合3)",
+        "name": "洪涝中等×泥石流高(组合3)",
+        "visible": true,
+        "symbol": {
+         "type": "CIMPolygonSymbol",
+         "symbolLayers": [
+          {
+           "type": "CIMSolidFill",
+           "enable": true,
+           "color": {
+            "type": "CIMRGBColor",
+            "r": 217,
+            "g": 165,
+            "b": 33,
+            "alpha": 100
+           }
+          }
+         ]
+        },
+        "values": [
+         {
+          "type": "CIMUniqueValue",
+          "fieldValues": [
+           "3"
+          ],
+          "isNull": false
+         }
+        ]
+       },
+       {
+        "type": "CIMUniqueValueClass",
+        "editable": true,
+        "label": "洪涝较低×泥石流中等(组合4)",
+        "name": "洪涝较低×泥石流中等(组合4)",
+        "visible": true,
+        "symbol": {
+         "type": "CIMPolygonSymbol",
+         "symbolLayers": [
+          {
+           "type": "CIMSolidFill",
+           "enable": true,
+           "color": {
+            "type": "CIMRGBColor",
+            "r": 171,
+            "g": 214,
+            "b": 155,
+            "alpha": 100
+           }
+          }
+         ]
+        },
+        "values": [
+         {
+          "type": "CIMUniqueValue",
+          "fieldValues": [
+           "4"
+          ],
+          "isNull": false
+         }
+        ]
+       },
+       {
+        "type": "CIMUniqueValueClass",
+        "editable": true,
+        "label": "洪涝较高×泥石流较高(组合5)",
+        "name": "洪涝较高×泥石流较高(组合5)",
+        "visible": true,
+        "symbol": {
+         "type": "CIMPolygonSymbol",
+         "symbolLayers": [
+          {
+           "type": "CIMSolidFill",
+           "enable": true,
+           "color": {
+            "type": "CIMRGBColor",
+            "r": 240,
+            "g": 162,
+            "b": 84,
+            "alpha": 100
+           }
+          }
+         ]
+        },
+        "values": [
+         {
+          "type": "CIMUniqueValue",
+          "fieldValues": [
+           "5"
+          ],
+          "isNull": false
+         }
+        ]
+       },
+       {
+        "type": "CIMUniqueValueClass",
+        "editable": true,
+        "label": "洪涝较高×泥石流高(组合6)",
+        "name": "洪涝较高×泥石流高(组合6)",
+        "visible": true,
+        "symbol": {
+         "type": "CIMPolygonSymbol",
+         "symbolLayers": [
+          {
+           "type": "CIMSolidFill",
+           "enable": true,
+           "color": {
+            "type": "CIMRGBColor",
+            "r": 226,
+            "g": 129,
+            "b": 46,
+            "alpha": 100
+           }
+          }
+         ]
+        },
+        "values": [
+         {
+          "type": "CIMUniqueValue",
+          "fieldValues": [
+           "6"
+          ],
+          "isNull": false
+         }
+        ]
+       },
+       {
+        "type": "CIMUniqueValueClass",
+        "editable": true,
+        "label": "洪涝较低×泥石流较低(组合7)",
+        "name": "洪涝较低×泥石流较低(组合7)",
+        "visible": true,
+        "symbol": {
+         "type": "CIMPolygonSymbol",
+         "symbolLayers": [
+          {
+           "type": "CIMSolidFill",
+           "enable": true,
+           "color": {
+            "type": "CIMRGBColor",
+            "r": 212,
+            "g": 232,
+            "b": 203,
+            "alpha": 100
+           }
+          }
+         ]
+        },
+        "values": [
+         {
+          "type": "CIMUniqueValue",
+          "fieldValues": [
+           "7"
+          ],
+          "isNull": false
+         }
+        ]
+       },
+       {
+        "type": "CIMUniqueValueClass",
+        "editable": true,
+        "label": "洪涝较高×泥石流较低(组合8)",
+        "name": "洪涝较高×泥石流较低(组合8)",
+        "visible": true,
+        "symbol": {
+         "type": "CIMPolygonSymbol",
+         "symbolLayers": [
+          {
+           "type": "CIMSolidFill",
+           "enable": true,
+           "color": {
+            "type": "CIMRGBColor",
+            "r": 251,
+            "g": 223,
+            "b": 181,
+            "alpha": 100
+           }
+          }
+         ]
+        },
+        "values": [
+         {
+          "type": "CIMUniqueValue",
+          "fieldValues": [
+           "8"
+          ],
+          "isNull": false
+         }
+        ]
+       },
+       {
+        "type": "CIMUniqueValueClass",
+        "editable": true,
+        "label": "洪涝较高×泥石流中等(组合9)",
+        "name": "洪涝较高×泥石流中等(组合9)",
+        "visible": true,
+        "symbol": {
+         "type": "CIMPolygonSymbol",
+         "symbolLayers": [
+          {
+           "type": "CIMSolidFill",
+           "enable": true,
+           "color": {
+            "type": "CIMRGBColor",
+            "r": 247,
+            "g": 194,
+            "b": 132,
+            "alpha": 100
+           }
+          }
+         ]
+        },
+        "values": [
+         {
+          "type": "CIMUniqueValue",
+          "fieldValues": [
+           "9"
+          ],
+          "isNull": false
+         }
+        ]
+       },
+       {
+        "type": "CIMUniqueValueClass",
+        "editable": true,
+        "label": "洪涝较低×泥石流较高(组合10)",
+        "name": "洪涝较低×泥石流较高(组合10)",
+        "visible": true,
+        "symbol": {
+         "type": "CIMPolygonSymbol",
+         "symbolLayers": [
+          {
+           "type": "CIMSolidFill",
+           "enable": true,
+           "color": {
+            "type": "CIMRGBColor",
+            "r": 127,
+            "g": 194,
+            "b": 108,
+            "alpha": 100
+           }
+          }
+         ]
+        },
+        "values": [
+         {
+          "type": "CIMUniqueValue",
+          "fieldValues": [
+           "10"
+          ],
+          "isNull": false
+         }
+        ]
+       },
+       {
+        "type": "CIMUniqueValueClass",
+        "editable": true,
+        "label": "洪涝高×泥石流较高(组合11)",
+        "name": "洪涝高×泥石流较高(组合11)",
+        "visible": true,
+        "symbol": {
+         "type": "CIMPolygonSymbol",
+         "symbolLayers": [
+          {
+           "type": "CIMSolidFill",
+           "enable": true,
+           "color": {
+            "type": "CIMRGBColor",
+            "r": 229,
+            "g": 113,
+            "b": 95,
+            "alpha": 100
+           }
+          }
+         ]
+        },
+        "values": [
+         {
+          "type": "CIMUniqueValue",
+          "fieldValues": [
+           "11"
+          ],
+          "isNull": false
+         }
+        ]
+       },
+       {
+        "type": "CIMUniqueValueClass",
+        "editable": true,
+        "label": "洪涝中等×泥石流较低(组合12)",
+        "name": "洪涝中等×泥石流较低(组合12)",
+        "visible": true,
+        "symbol": {
+         "type": "CIMPolygonSymbol",
+         "symbolLayers": [
+          {
+           "type": "CIMSolidFill",
+           "enable": true,
+           "color": {
+            "type": "CIMRGBColor",
+            "r": 251,
+            "g": 231,
+            "b": 156,
+            "alpha": 100
+           }
+          }
+         ]
+        },
+        "values": [
+         {
+          "type": "CIMUniqueValue",
+          "fieldValues": [
+           "12"
+          ],
+          "isNull": false
+         }
+        ]
+       },
+       {
+        "type": "CIMUniqueValueClass",
+        "editable": true,
+        "label": "洪涝高×泥石流高(组合13)",
+        "name": "洪涝高×泥石流高(组合13)",
+        "visible": true,
+        "symbol": {
+         "type": "CIMPolygonSymbol",
+         "symbolLayers": [
+          {
+           "type": "CIMSolidFill",
+           "enable": true,
+           "color": {
+            "type": "CIMRGBColor",
+            "r": 200,
+            "g": 68,
+            "b": 53,
+            "alpha": 100
+           }
+          }
+         ]
+        },
+        "values": [
+         {
+          "type": "CIMUniqueValue",
+          "fieldValues": [
+           "13"
+          ],
+          "isNull": false
+         }
+        ]
+       },
+       {
+        "type": "CIMUniqueValueClass",
+        "editable": true,
+        "label": "洪涝较低×泥石流高(组合14)",
+        "name": "洪涝较低×泥石流高(组合14)",
+        "visible": true,
+        "symbol": {
+         "type": "CIMPolygonSymbol",
+         "symbolLayers": [
+          {
+           "type": "CIMSolidFill",
+           "enable": true,
+           "color": {
+            "type": "CIMRGBColor",
+            "r": 85,
+            "g": 168,
+            "b": 69,
+            "alpha": 100
+           }
+          }
+         ]
+        },
+        "values": [
+         {
+          "type": "CIMUniqueValue",
+          "fieldValues": [
+           "14"
+          ],
+          "isNull": false
+         }
+        ]
+       },
+       {
+        "type": "CIMUniqueValueClass",
+        "editable": true,
+        "label": "洪涝低×泥石流高(组合15)",
+        "name": "洪涝低×泥石流高(组合15)",
+        "visible": true,
+        "symbol": {
+         "type": "CIMPolygonSymbol",
+         "symbolLayers": [
+          {
+           "type": "CIMSolidFill",
+           "enable": true,
+           "color": {
+            "type": "CIMRGBColor",
+            "r": 88,
+            "g": 134,
+            "b": 188,
+            "alpha": 100
+           }
+          }
+         ]
+        },
+        "values": [
+         {
+          "type": "CIMUniqueValue",
+          "fieldValues": [
+           "15"
+          ],
+          "isNull": false
+         }
+        ]
+       },
+       {
+        "type": "CIMUniqueValueClass",
+        "editable": true,
+        "label": "洪涝低×泥石流较高(组合16)",
+        "name": "洪涝低×泥石流较高(组合16)",
+        "visible": true,
+        "symbol": {
+         "type": "CIMPolygonSymbol",
+         "symbolLayers": [
+          {
+           "type": "CIMSolidFill",
+           "enable": true,
+           "color": {
+            "type": "CIMRGBColor",
+            "r": 127,
+            "g": 169,
+            "b": 209,
+            "alpha": 100
+           }
+          }
+         ]
+        },
+        "values": [
+         {
+          "type": "CIMUniqueValue",
+          "fieldValues": [
+           "16"
+          ],
+          "isNull": false
+         }
+        ]
+       },
+       {
+        "type": "CIMUniqueValueClass",
+        "editable": true,
+        "label": "洪涝高×泥石流中等(组合17)",
+        "name": "洪涝高×泥石流中等(组合17)",
+        "visible": true,
+        "symbol": {
+         "type": "CIMPolygonSymbol",
+         "symbolLayers": [
+          {
+           "type": "CIMSolidFill",
+           "enable": true,
+           "color": {
+            "type": "CIMRGBColor",
+            "r": 239,
+            "g": 154,
+            "b": 143,
+            "alpha": 100
+           }
+          }
+         ]
+        },
+        "values": [
+         {
+          "type": "CIMUniqueValue",
+          "fieldValues": [
+           "17"
+          ],
+          "isNull": false
+         }
+        ]
+       },
+       {
+        "type": "CIMUniqueValueClass",
+        "editable": true,
+        "label": "洪涝高×泥石流较低(组合18)",
+        "name": "洪涝高×泥石流较低(组合18)",
+        "visible": true,
+        "symbol": {
+         "type": "CIMPolygonSymbol",
+         "symbolLayers": [
+          {
+           "type": "CIMSolidFill",
+           "enable": true,
+           "color": {
+            "type": "CIMRGBColor",
+            "r": 246,
+            "g": 194,
+            "b": 187,
+            "alpha": 100
+           }
+          }
+         ]
+        },
+        "values": [
+         {
+          "type": "CIMUniqueValue",
+          "fieldValues": [
+           "18"
+          ],
+          "isNull": false
+         }
+        ]
+       },
+       {
+        "type": "CIMUniqueValueClass",
+        "editable": true,
+        "label": "洪涝低×泥石流中等(组合19)",
+        "name": "洪涝低×泥石流中等(组合19)",
+        "visible": true,
+        "symbol": {
+         "type": "CIMPolygonSymbol",
+         "symbolLayers": [
+          {
+           "type": "CIMSolidFill",
+           "enable": true,
+           "color": {
+            "type": "CIMRGBColor",
+            "r": 169,
+            "g": 200,
+            "b": 228,
+            "alpha": 100
+           }
+          }
+         ]
+        },
+        "values": [
+         {
+          "type": "CIMUniqueValue",
+          "fieldValues": [
+           "19"
+          ],
+          "isNull": false
+         }
+        ]
+       },
+       {
+        "type": "CIMUniqueValueClass",
+        "editable": true,
+        "label": "洪涝中等×泥石流低(组合20)",
+        "name": "洪涝中等×泥石流低(组合20)",
+        "visible": true,
+        "symbol": {
+         "type": "CIMPolygonSymbol",
+         "symbolLayers": [
+          {
+           "type": "CIMSolidFill",
+           "enable": true,
+           "color": {
+            "type": "CIMRGBColor",
+            "r": 253,
+            "g": 243,
+            "b": 200,
+            "alpha": 100
+           }
+          }
+         ]
+        },
+        "values": [
+         {
+          "type": "CIMUniqueValue",
+          "fieldValues": [
+           "20"
+          ],
+          "isNull": false
+         }
+        ]
+       },
+       {
+        "type": "CIMUniqueValueClass",
+        "editable": true,
+        "label": "洪涝低×泥石流较低(组合21)",
+        "name": "洪涝低×泥石流较低(组合21)",
+        "visible": true,
+        "symbol": {
+         "type": "CIMPolygonSymbol",
+         "symbolLayers": [
+          {
+           "type": "CIMSolidFill",
+           "enable": true,
+           "color": {
+            "type": "CIMRGBColor",
+            "r": 207,
+            "g": 227,
+            "b": 242,
+            "alpha": 100
+           }
+          }
+         ]
+        },
+        "values": [
+         {
+          "type": "CIMUniqueValue",
+          "fieldValues": [
+           "21"
+          ],
+          "isNull": false
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "polygonMinAngle": 0.0,
+    "polygonMaxAngle": 360.0
+   },
+   "transparency": 0.0
+  }
+ ],
+ "version": "3.0.0"
+}

@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="595.275591pt" height="841.889764pt" viewBox="0 0 595.275591 841.889764" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-23T21:07:17.743068</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 841.889764 
+L 595.275591 841.889764 
+L 595.275591 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 41.952756 150.23622 
+L 553.322835 150.23622 
+Q 558.425197 150.23622 558.425197 145.133858 
+L 558.425197 78.80315 
+Q 558.425197 73.700787 553.322835 73.700787 
+L 41.952756 73.700787 
+Q 36.850394 73.700787 36.850394 78.80315 
+L 36.850394 145.133858 
+Q 36.850394 150.23622 41.952756 150.23622 
+z
+" clip-path="url(#p61ed78d350)" style="fill: #f2f6fa; stroke: #b8c8d8; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 297.637795 169.814791 
+Q 297.637795 176.598608 297.637795 181.59357 
+" clip-path="url(#p61ed78d350)" style="fill: none; stroke: #8aa5c0; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 300.237795 176.39357 
+L 297.637795 181.59357 
+L 295.037795 176.39357 
+z
+" clip-path="url(#p61ed78d350)" style="fill: #8aa5c0; stroke: #8aa5c0; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 41.952756 284.598425 
+L 553.322835 284.598425 
+Q 558.425197 284.598425 558.425197 279.496063 
+L 558.425197 190.488189 
+Q 558.425197 185.385827 553.322835 185.385827 
+L 41.952756 185.385827 
+Q 36.850394 185.385827 36.850394 190.488189 
+L 36.850394 279.496063 
+Q 36.850394 284.598425 41.952756 284.598425 
+z
+" clip-path="url(#p61ed78d350)" style="fill: #f2f6fa; stroke: #b8c8d8; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 297.637795 304.176996 
+Q 297.637795 310.960813 297.637795 315.955775 
+" clip-path="url(#p61ed78d350)" style="fill: none; stroke: #8aa5c0; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 300.237795 310.755775 
+L 297.637795 315.955775 
+L 295.037795 310.755775 
+z
+" clip-path="url(#p61ed78d350)" style="fill: #8aa5c0; stroke: #8aa5c0; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 41.952756 393.448819 
+L 553.322835 393.448819 
+Q 558.425197 393.448819 558.425197 388.346457 
+L 558.425197 324.850394 
+Q 558.425197 319.748031 553.322835 319.748031 
+L 41.952756 319.748031 
+Q 36.850394 319.748031 36.850394 324.850394 
+L 36.850394 388.346457 
+Q 36.850394 393.448819 41.952756 393.448819 
+z
+" clip-path="url(#p61ed78d350)" style="fill: #f2f6fa; stroke: #b8c8d8; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 297.637795 413.02739 
+Q 297.637795 419.811206 297.637795 424.806169 
+" clip-path="url(#p61ed78d350)" style="fill: none; stroke: #8aa5c0; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 300.237795 419.606169 
+L 297.637795 424.806169 
+L 295.037795 419.606169 
+z
+" clip-path="url(#p61ed78d350)" style="fill: #8aa5c0; stroke: #8aa5c0; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 41.952756 505.133858 
+L 553.322835 505.133858 
+Q 558.425197 505.133858 558.425197 500.031496 
+L 558.425197 433.700787 
+Q 558.425197 428.598425 553.322835 428.598425 
+L 41.952756 428.598425 
+Q 36.850394 428.598425 36.850394 433.700787 
+L 36.850394 500.031496 
+Q 36.850394 505.133858 41.952756 505.133858 
+z
+" clip-path="url(#p61ed78d350)" style="fill: #f2f6fa; stroke: #b8c8d8; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 297.637795 524.712429 
+Q 297.637795 531.496246 297.637795 536.491208 
+" clip-path="url(#p61ed78d350)" style="fill: none; stroke: #8aa5c0; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 300.237795 531.291208 
+L 297.637795 536.491208 
+L 295.037795 531.291208 
+z
+" clip-path="url(#p61ed78d350)" style="fill: #8aa5c0; stroke: #8aa5c0; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 41.952756 619.653543 
+L 553.322835 619.653543 
+Q 558.425197 619.653543 558.425197 614.551181 
+L 558.425197 545.385827 
+Q 558.425197 540.283465 553.322835 540.283465 
+L 41.952756 540.283465 
+Q 36.850394 540.283465 36.850394 545.385827 
+L 36.850394 614.551181 
+Q 36.850394 619.653543 41.952756 619.653543 
+z
+" clip-path="url(#p61ed78d350)" style="fill: #f2f6fa; stroke: #b8c8d8; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 297.637795 639.232114 
+Q 297.637795 646.015931 297.637795 651.010893 
+" clip-path="url(#p61ed78d350)" style="fill: none; stroke: #8aa5c0; stroke-width: 1.6; stroke-linecap: round"/>
+    <path d="M 300.237795 645.810893 
+L 297.637795 651.010893 
+L 295.037795 645.810893 
+z
+" clip-path="url(#p61ed78d350)" style="fill: #8aa5c0; stroke: #8aa5c0; stroke-width: 1.6; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 41.952756 739.84252 
+L 553.322835 739.84252 
+Q 558.425197 739.84252 558.425197 734.740157 
+L 558.425197 659.905512 
+Q 558.425197 654.80315 553.322835 654.80315 
+L 41.952756 654.80315 
+Q 36.850394 654.80315 36.850394 659.905512 
+L 36.850394 734.740157 
+Q 36.850394 739.84252 41.952756 739.84252 
+z
+" clip-path="url(#p61ed78d350)" style="fill: #f2f6fa; stroke: #b8c8d8; stroke-width: 0.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'SimHei'; text-anchor: middle; fill: #1f4e79" x="297.637795" y="40.823696" transform="rotate(-0 297.637795 40.823696)">万乡河流域洪涝—泥石流双灾种危险性组合</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 15px; font-family: 'SimHei'; text-anchor: middle; fill: #1f4e79" x="297.637795" y="63.500861" transform="rotate(-0 297.637795 63.500861)">及承灾体暴露分析技术路线图</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'SimHei'; text-anchor: middle; fill: #1f4e79" x="297.637795" y="92.006828" transform="rotate(-0 297.637795 92.006828)">阶段一　数据准备与预处理</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman', 'SimHei'; text-anchor: middle; fill: #262626" x="297.637795" y="109.513812" transform="rotate(-0 297.637795 109.513812)">DEM及地形数据、降雨数据、河流及道路数据、土地覆盖数据、岩性数据、</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9.8px; font-family: 'Times New Roman', 'SimHei'; text-anchor: middle; fill: #262626" x="297.637795" y="124.909197" transform="rotate(-0 297.637795 124.909197)">人口格网、建筑物及公共设施、历史灾害资料　（统一至EPSG:32649 / 100m网格）</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'SimHei'; text-anchor: middle; fill: #1f4e79" x="297.637795" y="203.691868" transform="rotate(-0 297.637795 203.691868)">阶段二　评价指标构建</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman', 'SimHei'; text-anchor: middle; fill: #262626" x="297.637795" y="221.198852" transform="rotate(-0 297.637795 221.198852)">洪涝评价指标（6项）：距河距离、河网密度、HAND、坡度、土地覆盖、降雨</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman', 'SimHei'; text-anchor: middle; fill: #262626" x="297.637795" y="236.789403" transform="rotate(-0 297.637795 236.789403)">泥石流评价指标（7项）：坡度、距潜在沟道距离、岩性、地形起伏度、距道路距离、土地覆盖、降雨</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9.5px; font-family: 'Times New Roman', 'SimHei'; text-anchor: middle; fill: #595959" x="297.637795" y="252.055247" transform="rotate(-0 297.637795 252.055247)">各因子完成分级与赋值（统一100m网格）</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'SimHei'; text-anchor: middle; fill: #1f4e79" x="297.637795" y="338.054072" transform="rotate(-0 297.637795 338.054072)">阶段三　AHP权重计算与一致性检验</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman', 'SimHei'; text-anchor: middle; fill: #262626" x="297.637795" y="355.561056" transform="rotate(-0 297.637795 355.561056)">洪涝、泥石流两套评价体系分别构建判断矩阵，独立计算AHP权重</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman', 'SimHei'; text-anchor: middle; fill: #262626" x="297.637795" y="371.110592" transform="rotate(-0 297.637795 371.110592)">一致性检验：洪涝 CR=0.0112＜0.1，泥石流 CR=0.0145＜0.1，均通过检验</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'SimHei'; text-anchor: middle; fill: #1f4e79" x="297.637795" y="446.904466" transform="rotate(-0 297.637795 446.904466)">阶段四　单灾种危险性评价</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman', 'SimHei'; text-anchor: middle; fill: #262626" x="297.637795" y="464.41145" transform="rotate(-0 297.637795 464.41145)">洪涝危险性指数 Hf=Σwi·Ri；泥石流危险性指数 Hd=Σwj·Rj</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman', 'SimHei'; text-anchor: middle; fill: #262626" x="297.637795" y="480.002001" transform="rotate(-0 297.637795 480.002001)">自然断点法（Jenks）分为五级 → 输出洪涝、泥石流危险性分区结果</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'SimHei'; text-anchor: middle; fill: #1f4e79" x="297.637795" y="558.589505" transform="rotate(-0 297.637795 558.589505)">阶段五　双灾种组合分析</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman', 'SimHei'; text-anchor: middle; fill: #262626" x="297.637795" y="576.096489" transform="rotate(-0 297.637795 576.096489)">洪涝五级分区 × 泥石流五级分区空间组合 → 构建5×5组合矩阵</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman', 'SimHei'; text-anchor: middle; fill: #1f4e79" x="297.637795" y="591.687041" transform="rotate(-0 297.637795 591.687041)">识别实际出现的21种组合；重点分析组合13（高×高）、组合11（高×较高）、组合17（高×中等）</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'SimHei'; text-anchor: middle; fill: #1f4e79" x="297.637795" y="673.10919" transform="rotate(-0 297.637795 673.10919)">阶段六　典型组合与承灾体暴露分析</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman', 'SimHei'; text-anchor: middle; fill: #262626" x="297.637795" y="690.616174" transform="rotate(-0 297.637795 690.616174)">典型组合地形指标比较：高程、HAND、坡度、外围300m环带坡度</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 10.5px; font-family: 'Times New Roman', 'SimHei'; text-anchor: middle; fill: #262626" x="297.637795" y="706.206726" transform="rotate(-0 297.637795 706.206726)">承灾体暴露统计：人口暴露、建筑实际相交面积、道路实际相交长度、桥梁、学校、居民点</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8.5px; font-family: 'Times New Roman', 'SimHei'; fill: #595959" transform="translate(170.137795 811.088351)">注：流程内容与项目实际完成进度一致；组合编号采用项目官方编码</text>
+    <text style="font-size: 8.5px; font-family: 'Times New Roman', 'SimHei'; fill: #595959" transform="translate(126.165569 821.236056)">（组合13=洪涝高×泥石流高，组合11=洪涝高×泥石流较高，组合17=洪涝高×泥石流中等）。</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p61ed78d350">
+   <rect x="0" y="0" width="595.275591" height="841.889764"/>
+  </clipPath>
+ </defs>
+</svg>
