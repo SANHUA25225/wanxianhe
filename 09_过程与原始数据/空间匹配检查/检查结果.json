@@ -1,0 +1,259 @@
+{
+ "method": {
+  "check_zone": "流域边界+5km缓冲",
+  "bfs_wall": "湘江为终止墙, 2m容差连通",
+  "outlet_rule": "流域掩膜D8出流像元中acc最大者",
+  "crs": "EPSG:32649"
+ },
+ "basin_km2": 698.5,
+ "mask_cells": 776132,
+ "mask_km2": 698.5,
+ "n_segs": 60,
+ "n_wxh": 6,
+ "n_sys": 20,
+ "wxh_km": 30.7,
+ "wxh_in": 30.57,
+ "wxh_ratio": 0.9959,
+ "sys_km": 170.24,
+ "sys_in": 166.87,
+ "sys_ratio": 0.9802,
+ "n_anomaly": 0,
+ "n_anomaly_sys": 0,
+ "anomalies": [],
+ "name_rows": [
+  {
+   "name": "(未命名)",
+   "nseg": 23,
+   "km": 181.91,
+   "in_km": 63.78,
+   "ratio": 0.351,
+   "cls": "万乡河水系",
+   "n_anomaly": 0
+  },
+  {
+   "name": "湘江",
+   "nseg": 5,
+   "km": 46.74,
+   "in_km": 0.0,
+   "ratio": 0.0,
+   "cls": "外部/过境",
+   "n_anomaly": 0
+  },
+  {
+   "name": "长乡河",
+   "nseg": 2,
+   "km": 38.11,
+   "in_km": 38.11,
+   "ratio": 1.0,
+   "cls": "万乡河水系",
+   "n_anomaly": 0
+  },
+  {
+   "name": "山川河",
+   "nseg": 4,
+   "km": 34.41,
+   "in_km": 34.41,
+   "ratio": 1.0,
+   "cls": "万乡河水系",
+   "n_anomaly": 0
+  },
+  {
+   "name": "万乡河",
+   "nseg": 6,
+   "km": 30.7,
+   "in_km": 30.57,
+   "ratio": 0.996,
+   "cls": "万乡河主干",
+   "n_anomaly": 0
+  },
+  {
+   "name": "灌江渠道",
+   "nseg": 1,
+   "km": 28.73,
+   "in_km": 0.0,
+   "ratio": 0.0,
+   "cls": "人工渠道",
+   "n_anomaly": 0
+  },
+  {
+   "name": "白沙河",
+   "nseg": 3,
+   "km": 24.13,
+   "in_km": 0.0,
+   "ratio": 0.0,
+   "cls": "外部/过境",
+   "n_anomaly": 0
+  },
+  {
+   "name": "五福水库北干渠",
+   "nseg": 2,
+   "km": 21.78,
+   "in_km": 21.78,
+   "ratio": 1.0,
+   "cls": "人工渠道",
+   "n_anomaly": 0
+  },
+  {
+   "name": "灌江东干渠",
+   "nseg": 1,
+   "km": 21.61,
+   "in_km": 0.0,
+   "ratio": 0.0,
+   "cls": "人工渠道",
+   "n_anomaly": 0
+  },
+  {
+   "name": "五福水库东干渠",
+   "nseg": 2,
+   "km": 18.44,
+   "in_km": 10.68,
+   "ratio": 0.579,
+   "cls": "人工渠道",
+   "n_anomaly": 0
+  },
+  {
+   "name": "咸水口河",
+   "nseg": 2,
+   "km": 18.38,
+   "in_km": 0.0,
+   "ratio": 0.0,
+   "cls": "外部/过境",
+   "n_anomaly": 0
+  },
+  {
+   "name": "铜座河",
+   "nseg": 1,
+   "km": 13.87,
+   "in_km": 0.0,
+   "ratio": 0.0,
+   "cls": "外部/过境",
+   "n_anomaly": 0
+  },
+  {
+   "name": "大源里",
+   "nseg": 1,
+   "km": 12.4,
+   "in_km": 0.0,
+   "ratio": 0.0,
+   "cls": "外部/过境",
+   "n_anomaly": 0
+  },
+  {
+   "name": "灌阳河",
+   "nseg": 1,
+   "km": 9.44,
+   "in_km": 0.0,
+   "ratio": 0.0,
+   "cls": "外部/过境",
+   "n_anomaly": 0
+  },
+  {
+   "name": "梅溪河",
+   "nseg": 1,
+   "km": 7.17,
+   "in_km": 0.0,
+   "ratio": 0.0,
+   "cls": "外部/过境",
+   "n_anomaly": 0
+  },
+  {
+   "name": "小源里",
+   "nseg": 1,
+   "km": 4.89,
+   "in_km": 0.0,
+   "ratio": 0.0,
+   "cls": "外部/过境",
+   "n_anomaly": 0
+  },
+  {
+   "name": "渡源江",
+   "nseg": 1,
+   "km": 4.74,
+   "in_km": 0.0,
+   "ratio": 0.0,
+   "cls": "外部/过境",
+   "n_anomaly": 0
+  },
+  {
+   "name": "歌渡源",
+   "nseg": 2,
+   "km": 4.22,
+   "in_km": 0.0,
+   "ratio": 0.0,
+   "cls": "外部/过境",
+   "n_anomaly": 0
+  },
+  {
+   "name": "五福水库南干渠",
+   "nseg": 1,
+   "km": 3.21,
+   "in_km": 2.75,
+   "ratio": 0.857,
+   "cls": "人工渠道",
+   "n_anomaly": 0
+  }
+ ],
+ "mouth": {
+  "ll": [
+   111.07405,
+   25.92852
+  ],
+  "utm": [
+   507415.2,
+   2867770.0
+  ],
+  "d_wxh": 0.3,
+  "d_xiang": 0.5,
+  "d_bnd": 46.2,
+  "d_end": 0.5,
+  "out_rc": [
+   3097,
+   1690
+  ],
+  "out_utm": [
+   507384.0,
+   2867830.2
+  ],
+  "out_km2": 698.52,
+  "out_dev_pct": 0.0,
+  "out_d_wxh": 68.2,
+  "out_d_xiang": 42.2,
+  "out_d_bnd": 15.0,
+  "out_d_mouth": 67.8,
+  "n_outflow": 1,
+  "n_near2k": 1,
+  "naive_rc": [
+   3099,
+   1682
+  ],
+  "naive_km2": 3176.8,
+  "naive_utm": [
+   507444.0,
+   2868070.2
+  ],
+  "naive_d_wxh": 301.7,
+  "naive_d_xiang": 27.1,
+  "ok": true
+ },
+ "p08": {
+  "ll": [
+   110.9898,
+   26.0398
+  ],
+  "utm": [
+   498979.6,
+   2880091.5
+  ],
+  "in_basin": true,
+  "d_wxh": 231.3,
+  "d_bnd": 5856.3,
+  "grade": "B级(文献/图面数字化定位, 平面精度约±100~250m)",
+  "ok": true
+ },
+ "outflow": {
+  "n": 1,
+  "n_near2k": 1,
+  "ratio": 1.0,
+  "far": []
+ }
+}
