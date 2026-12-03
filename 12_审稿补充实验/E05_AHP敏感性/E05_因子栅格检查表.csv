@@ -1,0 +1,14 @@
+﻿灾种,代码,名称,文件,存在,crs,形状,分辨率m,nodata,有效像元,值域,1-5整数
+flood,F01,距河距离,cls_f01_dist_river.tif,True,EPSG:32649,"(277, 360)",100.0,255.0,69850,"[1, 2, 3, 4, 5]",True
+flood,F02,河网密度,cls_f02_drainage_density.tif,True,EPSG:32649,"(277, 360)",100.0,255.0,69850,"[1, 2, 3, 4, 5]",True
+flood,F04,HAND,cls_f04_hand.tif,True,EPSG:32649,"(277, 360)",100.0,255.0,69726,"[1, 2, 3, 4, 5]",True
+flood,F06,坡度(洪涝),cls_f06_slope_flood.tif,True,EPSG:32649,"(277, 360)",100.0,255.0,69850,"[1, 2, 3, 4, 5]",True
+flood,F07,土地覆盖(洪涝),cls_f07_landcover_flood.tif,True,EPSG:32649,"(277, 360)",100.0,255.0,69850,"[1, 2, 3, 4, 5]",True
+flood,F08,降雨Rx1day,cls_f08_rainfall.tif,True,EPSG:32649,"(277, 360)",100.0,255.0,69850,[3],True
+debris,D01,距沟道距离,cls_d01_dist_channel.tif,True,EPSG:32649,"(277, 360)",100.0,255.0,69850,"[1, 2, 3, 4, 5]",True
+debris,D02,距道路距离,cls_d02_dist_road.tif,True,EPSG:32649,"(277, 360)",100.0,255.0,69850,"[1, 2, 3, 4, 5]",True
+debris,D04,坡度(泥石流),cls_d04_slope_debris.tif,True,EPSG:32649,"(277, 360)",100.0,255.0,69850,"[1, 2, 3, 4, 5]",True
+debris,D05,地形起伏度,cls_d05_relief.tif,True,EPSG:32649,"(277, 360)",100.0,255.0,69850,"[1, 2, 3, 4, 5]",True
+debris,D06,岩性(物源易发性),cls_d06_lithology_debris.tif,True,EPSG:32649,"(277, 360)",100.0,255.0,69850,"[1, 2, 3, 4, 5]",True
+debris,D07,土地覆盖(泥石流),cls_d07_landcover_debris.tif,True,EPSG:32649,"(277, 360)",100.0,255.0,69850,"[1, 3, 4, 5]",True
+debris,D08,降雨Rx1day,cls_d08_rainfall.tif,True,EPSG:32649,"(277, 360)",100.0,255.0,69850,[3],True
