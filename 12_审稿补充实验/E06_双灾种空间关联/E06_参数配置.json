@@ -1,0 +1,32 @@
+{
+  "flood_index": "D:\\万乡河研究_最终验收版\\02_危险性评价\\Flood_Hazard_Index.tif",
+  "debris_index": "D:\\万乡河研究_最终验收版\\02_危险性评价\\Debris_Hazard_Index.tif",
+  "flood_cls": "D:\\万乡河研究_最终验收版\\02_危险性评价\\Flood_Hazard_Class_Jenks5.tif",
+  "debris_cls": "D:\\万乡河研究_最终验收版\\02_危险性评价\\Debris_Hazard_Class_Jenks5.tif",
+  "combine_std": "D:\\万乡河研究_最终验收版\\12_审稿补充实验\\00_标准Jenks口径统一与下游重算\\02_双灾种组合重算\\Hazard_Combine_Std.tif",
+  "r2_matrix": "D:\\万乡河研究_最终验收版\\12_审稿补充实验\\00_标准Jenks口径统一与下游重算\\02_双灾种组合重算\\R2_组合矩阵5x5.csv",
+  "seed": 20261212,
+  "n_shift": 999,
+  "n_block_perm": 199,
+  "block_sizes_cells": [
+    8,
+    16
+  ],
+  "max_lag_cells": 40,
+  "pixel_area_km2": 0.01,
+  "queen_无向邻接对": 276530,
+  "S0": 553060.0,
+  "相关范围估计": {
+    "Hf洪涝指数": {
+      "r<0.05范围m": null,
+      "r<1/e·r(100m)范围m": 1400
+    },
+    "Hd泥石流指数": {
+      "r<0.05范围m": null,
+      "r<1/e·r(100m)范围m": 2200
+    }
+  },
+  "共同有效区px": 69726,
+  "共同有效区km2": 697.26,
+  "与R2矩阵一致": true
+}
